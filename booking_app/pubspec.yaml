@@ -1,0 +1,26 @@
+
+name: booking_app
+description: BnB booking sample with Flask backend
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  provider: ^6.0.5
+  dio: ^5.4.0
+  flutter_secure_storage: ^9.0.0
+  cached_network_image: ^3.3.1
+  intl: ^0.18.1
+  timezone: ^0.10.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
